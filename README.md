@@ -2,7 +2,7 @@
 
 > Describe what data you need in plain English. AI writes optimized SQL with explanation, performance notes, index suggestions, and alternative approaches — in seconds.
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-10b981)](https://your-vercel-url.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-10b981)](https://sqlcraft-ai.vercel.app/)
 [![React](https://img.shields.io/badge/React-18-blue)]()
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)]()
 [![Groq](https://img.shields.io/badge/Groq-LLaMA_3.3_70B-orange)]()
